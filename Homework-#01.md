@@ -25,3 +25,37 @@
 동일한 필드인 테이블자료의 시군구명과 SGG_NM을 조인
 
 ![image](https://github.com/jangjunseo0519/jang_js/assets/143991863/87c98977-7e6c-4d9a-8910-4886c98db55c)
+
+기존 shp파일의 속성테이블에 해당 속성정보가 조인되었음을 알 수 있다.
+
+![image](https://github.com/jangjunseo0519/jang_js/assets/143991863/a0051a34-2d8b-44ef-9258-5b52d8350720)
+
+6. 부산관광지도 다운
+
+![image](https://github.com/jangjunseo0519/jang_js/assets/143991863/80f472b1-3fd3-4dc2-9197-91c31bc34d5a)
+
+7. 부산관광지도를 지오레퍼런스에 불러오기
+
+![image](https://github.com/jangjunseo0519/jang_js/assets/143991863/43a56322-af25-418a-8133-651a706620fa)
+
+8. gcp 추가하기
+
+지도캔버스에서 찾기를 통해 gcp를 10개 설정하였다.
+
+![image](https://github.com/jangjunseo0519/jang_js/assets/143991863/b78ef978-20f4-41cc-bc96-5ed7c4b20316)
+
+9. 지오레퍼런싱하기
+
+지오레퍼런싱을 통해 설정한 gcp를 조정한다.
+
+![image](https://github.com/jangjunseo0519/jang_js/assets/143991863/f5af006e-db51-481f-a873-052d26bebbbb)
+
+10. 실제 지도와 얼마나 차이 나는지 비교
+
+
+![image](https://github.com/jangjunseo0519/jang_js/assets/143991863/800b466b-077a-4627-ab8a-8b47a43fb1fb)
+
+11. 다른 gis(시군구 경계지도)와 비교
+
+![image](https://github.com/jangjunseo0519/jang_js/assets/143991863/2d810112-56d5-435c-bd49-cc4dccff1d9c)
+
